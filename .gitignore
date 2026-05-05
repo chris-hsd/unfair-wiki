@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Obsidian workspace/cache (keep config & plugins, drop ephemeral state)
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/.trash/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temp / logs
+*.log
+*.tmp
+Thumbs.db

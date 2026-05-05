@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"3b495515072332c3","type":"group","x":-1740,"y":-940,"width":640,"height":459,"color":"4","label":"Verhalten"},
+		{"id":"89c4666b5b9c9f5a","type":"file","file":"AG Leiter_in/Verhalten (Events)/adressieren.md","x":-1720,"y":-920,"width":260,"height":200,"color":"4"},
+		{"id":"3aab2edf95d57792","type":"file","file":"AG Leiter_in/Verhalten (Events)/unterstützen.md","x":-1420,"y":-920,"width":300,"height":200,"color":"4"},
+		{"id":"ed81a688df135bbc","type":"file","file":"AG Leiter_in/Verhalten (Events)/framen.md","x":-1720,"y":-680,"width":260,"height":179,"color":"4"},
+		{"id":"d600921507cb5284","type":"file","file":"AG Leiter_in/Verhalten (Events)/eingreifen.md","x":-1420,"y":-680,"width":300,"height":179,"color":"4"},
+		{"id":"32eb55801a00a210","type":"text","text":"AG Leiter","x":-1320,"y":-1220,"width":250,"height":60,"color":"4"}
+	],
+	"edges":[
+		{"id":"3002e71d698eeb8e","fromNode":"32eb55801a00a210","fromSide":"bottom","toNode":"3b495515072332c3","toSide":"top","label":"wird aktiv"}
+	]
+}

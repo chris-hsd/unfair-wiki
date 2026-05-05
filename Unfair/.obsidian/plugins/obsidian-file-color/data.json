@@ -1,0 +1,35 @@
+{
+  "cascadeColors": false,
+  "colorBackground": true,
+  "palette": [
+    {
+      "id": "nblr7KpkmdnbZPVsNbzyk",
+      "name": "AG Leiterin",
+      "value": "#7d8dcf"
+    },
+    {
+      "id": "yKMTVYgp1aal2im7imTdC",
+      "name": "AG Event",
+      "value": "#84a986"
+    },
+    {
+      "id": "HnIvW5-dMlP-CyCQDMH4q",
+      "name": "AG Projekt ",
+      "value": "#cd9dcc"
+    }
+  ],
+  "fileColors": [
+    {
+      "path": "AG Projekte/Projektparameter/Ressourcenbedarf.md",
+      "color": "yKMTVYgp1aal2im7imTdC"
+    },
+    {
+      "path": "AG Leiter_in/Charakter (Parameter)/Interpretation.md",
+      "color": "yKMTVYgp1aal2im7imTdC"
+    },
+    {
+      "path": "AG Leiter_in/Charakter (Parameter)/Regelbindung.md",
+      "color": "yKMTVYgp1aal2im7imTdC"
+    }
+  ]
+}
